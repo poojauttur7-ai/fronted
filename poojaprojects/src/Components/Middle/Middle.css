@@ -1,0 +1,79 @@
+.full{
+    display:flex;
+    flex-wrap: wrap;
+    margin-left: 40px;
+}
+
+.box{
+    margin-top: 20px;
+    height: 350px;
+    width: 260px;
+    border: 2px solid color black;
+    background-color: rgb(191, 210, 118);
+    border-radius: 20px;
+    margin-right: 20px;
+    box-shadow: 0 0 20px black;border: 2px solid black;
+    
+
+}
+
+.box:hover{
+     box-shadow: 0 0 80px rgb(212, 226, 8);
+
+
+}
+.img1{
+     height: 220px;
+    width: 240px;
+     border-radius: 20px;
+     margin-left: 10px;
+     margin-top: 7px;
+
+}
+.pp{
+    margin-left: 13px;
+    margin-top: 0px;
+}
+.price{
+    color: rgb(56, 9, 9);
+    font-size: 21px;
+    font-weight: bold;
+    margin-left: 10px;
+}
+.deatils{
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 10px;
+}
+.rating{
+    display: flex;
+    justify-content: space-between;
+}
+.rate{
+     color: rgb(150, 13, 109);
+    font-size: 21px;
+    font-weight: bold;
+    margin-right: 20px;
+}
+.buy{
+     display: flex;
+    justify-content: space-between;
+    margin-bottom: 10px;
+}
+
+.button{
+    background-color:rgb(236, 74, 141);
+    color: rgb(74, 65, 17);
+    font: 10px;
+    padding: 5px 10px 5px 10px;
+    border-radius: 4px;
+    margin-bottom: 20px;
+    margin-right: 15px;
+
+}
+.button:hover{
+    background-color: rgb(232, 232, 122);
+
+}
+
+
